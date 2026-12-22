@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react'
 import { AnimatePresence } from 'framer-motion'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { BackgroundVideo } from './components/BackgroundVideo'
@@ -121,6 +122,7 @@ function App() {
           {stage === 'reveal' && <RevealScreen key="reveal" sparkle={sparkle} />}
         </AnimatePresence>
       </main>
+      <Analytics />
     </div>
   )
 }
